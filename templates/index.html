@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanjina Shrestha - Photography</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="{{ url_for('index') }}">Sanjina Shrestha</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="{{ url_for('index') }}">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="{{ url_for('gallery') }}">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="{{ url_for('about') }}">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="{{ url_for('contact') }}">Contact</a></li>
+                <li class="nav-item"><a class="nav-link login-btn" href="{{ url_for('login') }}">Login</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Capturing Memories</h1>
+        <p>Through My Lens</p>
+        <a href="{{ url_for('gallery') }}" class="hero-btn">View Gallery</a>
+    </div>
+</section>
+
+<!-- Featured Photos -->
+<section class="featured">
+    <div class="container">
+        <h2 class="section-title">My Works</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="photo-box">
+                    <img src="{{ url_for('static', filename='images/seema.jpg') }}" alt="Seema">
+                    <div class="photo-info"><h3>Seema</h3></div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="photo-box">
+                    <img src="{{ url_for('static', filename='images/nikita.jpg') }}" alt="Nikita">
+                    <div class="photo-info"><h3>Nikita</h3></div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="photo-box">
+                    <img src="{{ url_for('static', filename='images/anjila.jpg') }}" alt="Anjila">
+                    <div class="photo-info"><h3>Anjila</h3></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Preview -->
+<section class="about-preview">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <img src="{{ url_for('static', filename='images/sanjina.webp') }}" class="about-img" alt="Sanjina">
+            </div>
+            <div class="col-md-6">
+                <h2>Hello, I'm Sanjina</h2>
+                <p>A passionate photographer from Dhading, Nepal. I love capturing the natural beauty of my homeland and sharing it with the world.</p>
+                <a href="{{ url_for('about') }}" class="simple-btn">Learn More</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2026 Sanjina Shrestha | Dhading, Nepal</p>
+        <div class="social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
